@@ -1,0 +1,20 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Application.Services.ChatService.DTOs
+{
+    public class GetChatResponse
+    {
+        public int Id { get; set; }
+        public string LastMessage { get; set; }
+
+        public int FirstUserId { get; set; }
+        public string FirstUserName { get; set; }
+
+        public int SecondUserId { get; set; }
+        public string SecondUserName { get; set; }
+    }
+}
